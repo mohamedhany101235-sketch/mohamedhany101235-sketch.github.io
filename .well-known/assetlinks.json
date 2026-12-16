@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.hikayatna.gift",
+        "sha256_cert_fingerprints": ["F5:3E:AE:A7:D1:29:1B:FE:14:A2:E7:C6:66:20:4A:BD:FD:A8:BA:28:A3:63:F3:B0:08:45:49:2F:5C:1D:CA:A7"]
+      }
+    }]
